@@ -3,30 +3,31 @@ const Projects = [
     "id": 1,
     "name": "Coffee Shop Website",
     "image": "https://images.unsplash.com/photo-1670045948319-3105501e85ae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-    "link": "https://example.com/coffee-shop"
+    "link": "https://aditi-3903.github.io/Coffee-Shop/"
   },
   {
     "id": 2,
-    "name": "Fruit Store Website",
-    "image": "https://images.unsplash.com/photo-1764390745171-d20ae765eb1f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "name": "Portfolio Website",
+    "image": "https://media.licdn.com/dms/image/v2/C4D12AQENw9GUPGXhxw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1563704499299?e=2147483647&v=beta&t=3J-GoauNYX82R23Y37PCAncHfxw3E_I4ukHmyIhMXvI",
+    "link": "https://aditi-3903.github.io/Portfolio/"
   },
   {
     "id": 3,
-    "name": "AI SaaS Landing Page",
-    "image": "https://images.unsplash.com/photo-1642132652860-471b4228023e?q=80&w=1460&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-    "link": "https://example.com/ai-saas"
+    "name": "Responsive Message App Website",
+    "image": "https://images.unsplash.com/photo-1566241477600-ac026ad43874?q=80&w=1146&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "link": "https://aditi-3903.github.io/MessageApp/"
   },
   {
     "id": 4,
     "name": "3D Animation Website",
     "image": "https://images.unsplash.com/photo-1648134859177-66e35b61e106?q=80&w=1460&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-    "link": "https://example.com/3d-animation"
+    "link": "https://aditi-3903.github.io/04-Animation/"
   },
   {
     "id": 5,
-    "name": "SkillTrack Learning Website",
-    "image": "https://images.unsplash.com/photo-1768055105012-4c53791b2877?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-    "link": "https://example.com/skilltrack"
+    "name": "Food Ordering Mobile UI Design",
+    "image": "https://images.unsplash.com/photo-1601972599720-36938d4ecd31?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "link": "https://www.figma.com/proto/Iw2885acjBouuRdMMD1HnX/food-ordering?node-id=2001-4&starting-point-node-id=2001%3A4&t=oFImq35xRZlTsjED-1"
   }
 ]
 export default Projects

@@ -2,11 +2,13 @@ import React, { useRef, useState } from 'react'
 import Logo from '../assets/images/Logo.avif'
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import Footer from './Footer';
 
 gsap.registerPlugin(useGSAP);
 
 const Navbar = () => {
+ const Navigate =  useNavigate()
 const [menuOpen, setMenuOpen] = useState(false)
   const navbarRef = useRef(null)
   // gsap hook
@@ -38,7 +40,7 @@ const [menuOpen, setMenuOpen] = useState(false)
         <div onClick={()=>setMenuOpen(false)} className={`fixed z-20 inset-0 bg-black text-white flex flex-col items-center justify-center gap-4 transition-transform duration-500 ${menuOpen?"translate-y-0":"-translate-y-full"} `}>
         <Link to="/"className='menu-link'>Home</Link>
         <Link to="/projects"className='menu-link'>Projects</Link>
-        <Link to="/contact"className='menu-link'>Contact</Link>
+        <Link to="" className='menu-link' >Contact</Link>
         </div>
     </div>
   )

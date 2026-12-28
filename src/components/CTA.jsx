@@ -30,7 +30,7 @@ const CTA = () => {
             Responsive Layouts.<br/>
             <span className="bg-gray-800"> Let's bring your vision to life!</span>
           </h4>
-          <GradientButton text="Book a Call" link={<Footer />} />
+          <GradientButton text="Book a Call" link="*"/>
         </div>
       </div>
     </>

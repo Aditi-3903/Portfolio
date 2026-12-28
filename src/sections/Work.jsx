@@ -142,7 +142,7 @@ const Work = () => {
             <a
               key={id}
               href={link}
-              className="relative block h-64 w-[340px] shrink-0 overflow-hidden rounded-2xl group lg:h-80 lg:w-[500px]"
+              className="relative block h-64 w-85 shrink-0 overflow-hidden rounded-2xl group lg:h-80 lg:w-125"
             >
               <img
                 src={image}

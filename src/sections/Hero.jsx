@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import ScrollTrigger from 'gsap/ScrollTrigger';
 import SplitText from 'gsap/SplitText';
+import Footer from '../components/Footer';
 
 gsap.registerPlugin(useGSAP,ScrollTrigger,SplitText);
 
@@ -84,7 +85,7 @@ const Hero = () => {
         Aditi Bhishnurkar
       </h1>
       <h2 className='text-6xl lg:text-[8vw] font-heading font-bold  leading-none tracking-tight mt-3 mb-6'>Web Developer<br/> & <span className='text-stroke'>UI Designer</span></h2>
-      <GradientButton text="Let's Talk" link="mailto= ad@gmail.com" className='gradient-btn' />
+      <GradientButton text="Let's Talk" link="" className='gradient-btn' />
  </div>
  <div className="star absolute -z-10 top-70 sm:top-50 md:top-30 right-[-15%] sm:right-[-5%] md:right-[-9%]">
  
